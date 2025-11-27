@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Живые Туры</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="tours.html">Туры</a>
+    <a href="reviews.html">Отзывы</a>
+  </nav>
+  <div class="theme-selector">
+    <button data-theme="mountain">Горное</button>
+    <button data-theme="beach">Пустынное</button>
+    <button data-theme="forest">Степное</button>
+  </div>
+  <div class="time-selector">
+    <button data-time="morning">Утро</button>
+    <button data-time="day">День</button>
+    <button data-time="evening">Вечер</button>
+    <button data-time="night">Ночь</button>
+  </div>
+</header>
+
+
+<main>
+  <div class="sky">
+    <div class="sun"></div>
+    <div class="moon"></div>
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+  </div>
+
+  <div class="landscape mountain"></div>
+  <div class="landscape beach"></div>
+  <div class="landscape forest"></div>
+
+  <section class="hero">
+  <h1>Путешествуй с нами!</h1>
+  <p>Выбери настроение и наслаждайся живыми турами</p>
+  <a href="tours.html" class="btn btn-tour">Посмотреть туры</a>
+</section>
+<div id="weather-container"></div>
+<div id="starfield" aria-hidden="true"></div>
+   
+   
+
+
+
+  </section>
+  
+</main>
+
+<footer>
+  <p>© 2025 Живые Туры</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

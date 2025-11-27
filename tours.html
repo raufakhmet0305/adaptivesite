@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Туры — Живые Туры</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./tours.css">
+</head>
+
+<body data-theme="mountain" data-time="day">
+
+<header>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="tours.html" class="active">Туры</a>
+    <a href="reviews.html">Отзывы</a>
+  </nav>
+
+  <div class="theme-selector">
+    <button data-theme="mountain">Горное</button>
+    <button data-theme="beach">Пустынное</button>
+    <button data-theme="forest">Степное</button>
+  </div>
+
+  <div class="time-selector">
+    <button data-time="morning">Утро</button>
+    <button data-time="day">День</button>
+    <button data-time="evening">Вечер</button>
+    <button data-time="night">Ночь</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Анимационное небо -->
+  <div class="sky">
+    <div class="sun"></div>
+    <div class="moon"></div>
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+  </div>
+  <div id="starfield" aria-hidden="true"></div>
+  <div id="weather-container"></div>
+
+  <!-- Ландшафты -->
+  <div class="landscape mountain"></div>
+  <div class="landscape beach"></div>
+  <div class="landscape forest"></div>
+
+  <!-- Карточки -->
+  <section class="tours-page">
+    <h1>Наши туры</h1>
+
+   <div class="cards">
+
+  <!-- Горный тур -->
+  <div class="card">
+      <img src="./img/mountain.jpg" alt="Горный тур">
+      <h3>Горный тур</h3>
+      <p>Путешествие по заснеженным горам с гидом.</p>
+
+      <button class="details-btn">Подробнее</button>
+
+      <div class="card-details">
+        <h4>Подробное описание</h4>
+        <p>
+          Горный тур — это путешествие по маршрутам различной сложности.
+          Вас ждут захватывающие виды, горные озёра, ледники и вершины.
+          Гид сопровождает всю группу и обеспечивает безопасность.
+        </p>
+        <ul>
+          <li>Длительность: 5–7 дней</li>
+          <li>Высота: до 3200 м</li>
+          <li>Сложность: средняя</li>
+        </ul>
+      </div>
+  </div>
+
+  <!-- Пустынный тур -->
+  <div class="card">
+      <img src="./img/dune.jpg" alt="Пустынный тур">
+      <h3>Пустынный тур</h3>
+      <p>Путешествие по песчаным дюнам с ночёвкой в оазисе.</p>
+
+      <button class="details-btn">Подробнее</button>
+
+      <div class="card-details">
+        <h4>Подробное описание</h4>
+        <p>
+          Пустынный тур проведёт вас по бескрайним дюнам, вам покажут
+          традиционные поселения кочевников и дадут возможность провести
+          ночь под звёздным небом.
+        </p>
+        <ul>
+          <li>Длительность: 3–5 дней</li>
+          <li>Переезды на верблюдах или джипах</li>
+          <li>Температура: +25…+40°C</li>
+        </ul>
+      </div>
+  </div>
+
+  <!-- Степной тур -->
+  <div class="card">
+      <img src="./img/plain.jpg" alt="Степной тур">
+      <h3>Степной тур</h3>
+      <p>Прогулки по бескрайним степям и знакомство с природой.</p>
+
+      <button class="details-btn">Подробнее</button>
+
+      <div class="card-details">
+        <h4>Подробное описание</h4>
+        <p>
+          Степной тур — это спокойное путешествие по широким равнинам,
+          где можно наблюдать животных, наслаждаться ветром и ощущением свободы.
+        </p>
+        <ul>
+          <li>Длительность: 2–4 дня</li>
+          <li>Маршруты для начинающих</li>
+          <li>Подходит для семейных поездок</li>
+        </ul>
+      </div>
+  </div>
+
+</div>
+
+<div id="quest-icons">
+  <span class="quest-item" data-id="mountain">❄</span>
+  <span class="quest-item" data-id="desert">🜚</span>
+  <span class="quest-item" data-id="steppe">🍃</span>
+</div>
+
+<div id="quest-popup" class="popup hidden">
+  <div class="popup-content">
+    <h2>🎉 Поздравляем!</h2>
+    <p>Вы нашли скрытый символ!</p>
+    <button id="close-popup">Закрыть</button>
+  </div>
+</div>
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Живые Туры</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

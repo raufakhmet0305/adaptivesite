@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Отзывы — Живые Туры</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./reviews.css"> 
+</head>
+<body data-theme="mountain" data-time="day">
+
+<header>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="tours.html">Туры</a>
+    <a href="reviews.html" class="active">Отзывы</a>
+  </nav>
+
+  <div class="theme-selector">
+    <button data-theme="mountain">Горное</button>
+    <button data-theme="beach">Пустынное</button>
+    <button data-theme="forest">Степное</button>
+  </div>
+
+  <div class="time-selector">
+    <button data-time="morning">Утро</button>
+    <button data-time="day">День</button>
+    <button data-time="evening">Вечер</button>
+    <button data-time="night">Ночь</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Живое небо -->
+  <div class="sky">
+    <div class="sun"></div>
+    <div class="moon"></div>
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+  </div>
+  <div id="weather-container"></div>
+  <div id="starfield" aria-hidden="true"></div>
+
+  <!-- Ландшафт -->
+  <div class="landscape mountain"></div>
+  <div class="landscape beach"></div>
+  <div class="landscape forest"></div>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="reviews-section">
+    <h1>Отзывы путешественников</h1>
+
+    <div class="reviews-grid">
+
+      <div class="reviews-grid">
+
+  <div class="review">
+    <h3>Анна Петрова</h3>
+    <p class="text">“Горный тур был просто волшебным! Гиды отличные, виды невероятные!”</p>
+    <span class="rating">★★★★★</span>
+  </div>
+
+  <div class="review">
+    <h3>Иван Сидоров</h3>
+    <p class="text">“Отдыхали в Степи — всё супер! Чисто, красиво, понравилось детям.”</p>
+    <span class="rating">★★★★☆</span>
+  </div>
+
+  <div class="review">
+    <h3>Мария Яковлева</h3>
+    <p class="text">“Степной тур оказался лучшим решением. Полное расслабление!”</p>
+    <span class="rating">★★★★★</span>
+  </div>
+
+  <div class="review">
+    <h3>Алексей Нуров</h3>
+    <p class="text">“Ездили с друзьями — эмоции на всю жизнь! Рекомендую!”</p>
+    <span class="rating">★★★★★</span>
+  </div>
+
+  <div class="review">
+    <h3>Елена Кравцова</h3>
+    <p class="text">“Пустынный тур превзошёл ожидания! сервис отличный.”</p>
+    <span class="rating">★★★★★</span>
+  </div>
+
+  <div class="review">
+    <h3>Дмитрий Захаров</h3>
+    <p class="text">“Взял горный тур — испытал настоящий адреналин! Очень круто.”</p>
+    <span class="rating">★★★★☆</span>
+  </div>
+
+  <div class="review">
+    <h3>Кристина Малышева</h3>
+    <p class="text">“Прекрасный Степной тур, тишина и природа — то, что нужно для отдыха.”</p>
+    <span class="rating">★★★★★</span>
+  </div>
+
+  <div class="review">
+    <h3>Олег Миронов</h3>
+    <p class="text">“Брали тур всей семьёй. Организация отличная! Мы остались довольны.”</p>
+    <span class="rating">★★★★★</span>
+  </div>
+
+  <div class="review">
+    <h3>София Андреева</h3>
+    <p class="text">“Самые лучшие туры! Хотим поехать ещё раз, сервис на высоте.”</p>
+    <span class="rating">★★★★★</span>
+  </div>
+
+</div>
+
+
+    </div>
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Живые Туры</p>
+</footer>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

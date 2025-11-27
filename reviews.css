@@ -1,0 +1,68 @@
+/* ===== СЕКЦИЯ ОТЗЫВОВ ===== */
+.reviews-section {
+    position: relative;
+    z-index: 10;                /* поверх фона */
+    padding: 120px 20px 80px;
+    text-align: center;
+    color: #fff;
+}
+
+.reviews-section h1 {
+    font-size: 42px;
+    margin-bottom: 40px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* ===== СЕТКА ОТЗЫВОВ ===== */
+.reviews-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    position: relative;
+    z-index: 10;
+}
+
+/* ===== КАРТОЧКА ОТЗЫВА ===== */
+.review {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    padding: 25px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.review:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Имя */
+.review h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.4);
+}
+
+/* Текст */
+.review .text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    opacity: 0.95;
+}
+
+/* Оценка */
+.review .rating {
+    display: block;
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #ffeb3b;
+    text-shadow: 0 0 10px rgba(0,0,0,0.4);
+}

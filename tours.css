@@ -1,0 +1,343 @@
+/* Сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Фон */
+body {
+    background: linear-gradient(#0b1a2c, #09101b);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Навигация */
+header {
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(4px);
+}
+
+nav a {
+    margin-right: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a.active,
+nav a:hover {
+    color: #ffb400;
+}
+
+/* Кнопки темы и времени */
+.theme-selector button,
+.time-selector button {
+    background: #283040;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    margin-left: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-selector button:hover,
+.time-selector button:hover {
+    background: #ffb400;
+    color: #000;
+}
+
+/* Небо и фоновые элементы */
+.sky {
+    position: relative;
+    height: 300px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.sun, .moon {
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    top: 40px;
+    transition: 1s ease;
+}
+
+/* Солнце */
+.sun {
+    background: #fff4b0;
+    box-shadow: 0 0 25px #fff4b0;
+    left: 70%;
+}
+
+/* Луна */
+.moon {
+    background: #d7d7d7;
+    box-shadow: 0 0 25px #d7d7d7;
+    left: 85%;
+    opacity: 0;
+}
+
+/* Облака */
+.cloud {
+    position: absolute;
+    width: 140px;
+    height: 50px;
+    background: #d7d7d7;
+    border-radius: 30px;
+    opacity: 0.8;
+    filter: blur(1px);
+    animation: cloudMove 20s linear infinite;
+}
+
+.cloud1 { top: 80px; left: -100px; animation-duration: 24s; }
+.cloud2 { top: 140px; left: -200px; animation-duration: 30s; }
+
+@keyframes cloudMove {
+    from { transform: translateX(0); }
+    to { transform: translateX(1600px); }
+}
+
+/* Ландшафт */
+.landscape {
+    height: 200px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    display: none;
+}
+
+.landscape.mountain {
+    background: url('assets/bg/mountains.png') bottom center/cover no-repeat;
+}
+
+.landscape.beach {
+    background: url('assets/bg/beach.png') bottom center/cover no-repeat;
+}
+
+.landscape.forest {
+    background: url('assets/bg/forest.png') bottom center/cover no-repeat;
+}
+
+/* Карточки */
+.tours-page {
+    position: relative;
+    z-index: 10;
+    padding: 40px 20px;
+}
+
+.tours-page h1 {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: 280px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #fff;
+    padding-top: 12px;
+}
+
+.card p {
+    color: #ddd;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #ffb400;
+    padding: 10px 18px;
+    border-radius: 6px;
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffd46a;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .sun, .moon {
+        width: 70px;
+        height: 70px;
+    }
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #241e1e;
+  width: 320px;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.details-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: none;
+  background: #ff6600;
+  color: #251919;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.details-btn:hover {
+  background: #ff3300;
+}
+
+/* скрытый блок */
+.card-details {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding-top: 0;
+  transition: 0.5s ease;
+}
+
+/* открытое состояние */
+.card.open .card-details {
+  max-height: 400px;
+  opacity: 1;
+  padding-top: 15px;
+}
+
+
+/* Иконки */
+#quest-icons {
+  position: relative;
+  width: 100%;
+  height: 0; /* чтобы не ломало сетку */
+}
+
+.quest-item {
+  position: absolute;
+  font-size: 32px;
+  opacity: 0.3;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Расположение (можно менять) */
+.quest-item[data-id="mountain"] {
+  top: 20px;
+  left: 40px;
+}
+.quest-item[data-id="desert"] {
+  top: 120px;
+  right: 60px;
+}
+.quest-item[data-id="steppe"] {
+  top: 150px;
+  left: 80px;
+}
+
+/* Найденный */
+.quest-item.found {
+  opacity: 1;
+  transform: scale(1.3);
+  filter: drop-shadow(0 0 5px yellow);
+}
+
+/* Popup */
+.popup.hidden {
+  display: none;
+}
+
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  background: rgb(0, 0, 0);
+  padding: 25px;
+  border-radius: 10px;
+  width: 260px;
+  text-align: center;
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+#close-popup {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
